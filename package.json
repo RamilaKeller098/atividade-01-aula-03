@@ -1,0 +1,21 @@
+{
+  "name": "atividade-01-aula-03",
+  "version": "1.0.0",
+  "description": "Projeto da atividade de Docker, Node.js e MongoDB.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RamilaKeller098/atividade-01-aula-03.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/RamilaKeller098/atividade-01-aula-03/issues"
+  },
+  "homepage": "https://github.com/RamilaKeller098/atividade-01-aula-03#readme"
+}
